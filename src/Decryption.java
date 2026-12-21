@@ -15,17 +15,18 @@
  */
 public class Decryption {
 
-    // ---------------------------------------------------------------------
-    // Person 1
-    // ---------------------------------------------------------------------
-
     /**
      * Schritt 1: Addiere zu jedem Element den passenden Buchstaben deines Weihnachts-Entschlüsselungswortes.
      */
     public static void applyDecryptionWord1(char[][] matrix) {
         String word = "Geschenk";
 
-        // TODO Person 1: hier implementieren
+        for (int row = 0; row < matrix.length; row++) {
+            for (int column = 0; column < matrix[row].length; column++) {
+                char letter = word.charAt(column % word.length());
+                matrix[row][column] = (char) (matrix[row][column] + letter);
+            }
+        }
 
     }
 
