@@ -43,7 +43,12 @@ public class Decryption {
         String word = "Rentier";
 
         // TODO Person 2: hier implementieren
-
+        for(int row=0; row< matrix.length; row++){
+            for(int column=0; column< matrix.[row].length; column++){
+                char letter = word.charAt(column % word.length());
+                matrix[row][column] = (char) (matrix[row][column] -letter);
+            }
+        }
     }
 
 
